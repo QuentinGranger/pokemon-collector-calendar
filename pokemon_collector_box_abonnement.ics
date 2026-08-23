@@ -9,31 +9,63 @@ SUMMARY:📦 Ouverture Pokémon Collector Box - 50€
 DTSTART:20260901T100000
 DTEND:20260901T110000
 RRULE:FREQ=MONTHLY
-DESCRIPTION:Créer ta box Pokémon personnelle (~50€). 15€ cartes ou boosters - 20€ objet Pokémon - 10€ protection ou rangement - 5€ bonus plaisir.
+DESCRIPTION:Créer ta box Pokémon personnelle. Budget conseillé : 50€.\n15€ cartes ou boosters.\n20€ objet Pokémon (peluche, figurine, goodies).\n10€ protection ou rangement.\n5€ bonus plaisir (snack japonais, magazine, petit accessoire).
 END:VEVENT
 
 BEGIN:VEVENT
-SUMMARY:🔎 Veille sorties Pokémon et achats stratégiques
-DTSTART:20260915T190000
-DTEND:20260915T193000
+SUMMARY:📝 Wishlist Pokémon du mois
+DTSTART:20260902T190000
+DTEND:20260902T193000
 RRULE:FREQ=MONTHLY
-DESCRIPTION:Regarder les sorties Pokémon TCG, Pokémon Center, figurines et objets collector. Éviter les achats impulsifs.
-END:VEVENT
-
-BEGIN:VEVENT
-SUMMARY:🏆 Achat patrimoine Pokémon trimestriel
-DTSTART:20260901T120000
-DTEND:20260901T130000
-RRULE:FREQ=MONTHLY;INTERVAL=3
-DESCRIPTION:Achat d'une pièce importante : ETB, coffret anniversaire, carte recherchée ou objet collector.
+DESCRIPTION:Définir les envies du mois : cartes recherchées, objets Pokémon, sorties prévues. Prioriser avant d'acheter.
 END:VEVENT
 
 BEGIN:VEVENT
 SUMMARY:🧰 Organisation collection Pokémon
 DTSTART:20260907T190000
-DTEND:20260907T193000
+DTEND:20260907T200000
 RRULE:FREQ=MONTHLY
-DESCRIPTION:Classer les cartes, vérifier les protections et mettre à jour l'inventaire collection.
+DESCRIPTION:Classer les cartes, vérifier sleeves et protections, ranger les nouveaux objets et mettre à jour l'inventaire.
+END:VEVENT
+
+BEGIN:VEVENT
+SUMMARY:🔎 Veille sorties Pokémon et marché collector
+DTSTART:20260915T190000
+DTEND:20260915T193000
+RRULE:FREQ=MONTHLY
+DESCRIPTION:Regarder les nouvelles extensions TCG, sorties Pokémon Center, figurines, peluches et opportunités intéressantes.
+END:VEVENT
+
+BEGIN:VEVENT
+SUMMARY:📸 Photo souvenir Pokémon Box
+DTSTART:20260920T150000
+DTEND:20260920T153000
+RRULE:FREQ=MONTHLY
+DESCRIPTION:Prendre une photo de la box du mois et documenter la progression de la collection.
+END:VEVENT
+
+BEGIN:VEVENT
+SUMMARY:💰 Budget Pokémon et bilan du mois
+DTSTART:20260928T190000
+DTEND:20260928T193000
+RRULE:FREQ=MONTHLY
+DESCRIPTION:Faire le bilan : dépenses, achats réussis, envies reportées et budget du mois suivant.
+END:VEVENT
+
+BEGIN:VEVENT
+SUMMARY:🏆 Achat patrimoine Pokémon
+DTSTART:20260901T120000
+DTEND:20260901T130000
+RRULE:FREQ=MONTHLY;INTERVAL=3
+DESCRIPTION:Achat d'une pièce importante tous les 3 mois : ETB anniversaire, coffret premium, carte recherchée ou objet collector durable.
+END:VEVENT
+
+BEGIN:VEVENT
+SUMMARY:🎁 Grande ouverture collector anniversaire
+DTSTART:20261201T120000
+DTEND:20261201T130000
+RRULE:FREQ=YEARLY
+DESCRIPTION:Créer une grosse box annuelle avec une pièce plaisir et un souvenir Pokémon important.
 END:VEVENT
 
 END:VCALENDAR
