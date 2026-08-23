@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pokemon Collector Box//ChatGPT//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+
+BEGIN:VEVENT
+SUMMARY:📦 Ouverture Pokémon Collector Box - 50€
+DTSTART:20270101T100000
+DTEND:20270101T110000
+RRULE:FREQ=MONTHLY
+DESCRIPTION:Créer ta box Pokémon personnelle (~50€). 15€ cartes ou boosters - 20€ objet Pokémon - 10€ protection ou rangement - 5€ bonus plaisir.
+END:VEVENT
+
+BEGIN:VEVENT
+SUMMARY:🔎 Veille sorties Pokémon et achats stratégiques
+DTSTART:20270115T190000
+DTEND:20270115T193000
+RRULE:FREQ=MONTHLY
+DESCRIPTION:Regarder les sorties Pokémon TCG, Pokémon Center, figurines et objets collector. Éviter les achats impulsifs.
+END:VEVENT
+
+BEGIN:VEVENT
+SUMMARY:🏆 Achat patrimoine Pokémon trimestriel
+DTSTART:20270101T120000
+DTEND:20270101T130000
+RRULE:FREQ=MONTHLY;INTERVAL=3
+DESCRIPTION:Achat d'une pièce importante : ETB, coffret anniversaire, carte recherchée ou objet collector.
+END:VEVENT
+
+BEGIN:VEVENT
+SUMMARY:🧰 Organisation collection Pokémon
+DTSTART:20270107T190000
+DTEND:20270107T193000
+RRULE:FREQ=MONTHLY
+DESCRIPTION:Classer les cartes, vérifier les protections et mettre à jour l'inventaire collection.
+END:VEVENT
+
+END:VCALENDAR
