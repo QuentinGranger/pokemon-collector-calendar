@@ -9,15 +9,23 @@ SUMMARY:📦 Ouverture Pokémon Collector Box - 50€
 DTSTART:20260901T100000
 DTEND:20260901T110000
 RRULE:FREQ=MONTHLY
-DESCRIPTION:Créer ta box Pokémon personnelle. Budget conseillé : 50€.\n15€ cartes ou boosters.\n20€ objet Pokémon (peluche, figurine, goodies).\n10€ protection ou rangement.\n5€ bonus plaisir (snack japonais, magazine, petit accessoire).
+DESCRIPTION:Créer ta box Pokémon personnelle. Budget conseillé : 50€.\n15€ cartes ou boosters.\n20€ objet Pokémon (peluche, figurine, goodies).\n10€ protection ou rangement.\n5€ bonus plaisir.
 END:VEVENT
 
 BEGIN:VEVENT
-SUMMARY:📝 Wishlist Pokémon du mois
+SUMMARY:📝 Wishlist Pokémon et objectifs du mois
 DTSTART:20260902T190000
 DTEND:20260902T193000
 RRULE:FREQ=MONTHLY
-DESCRIPTION:Définir les envies du mois : cartes recherchées, objets Pokémon, sorties prévues. Prioriser avant d'acheter.
+DESCRIPTION:Définir les envies : cartes recherchées, Pokémon favoris, objets collector, sorties prévues. Fixer une priorité avant achat.
+END:VEVENT
+
+BEGIN:VEVENT
+SUMMARY:📚 Apprentissage Pokémon du mois
+DTSTART:20260905T150000
+DTEND:20260905T160000
+RRULE:FREQ=MONTHLY
+DESCRIPTION:Découvrir une génération, une série TCG, un Pokémon emblématique ou l'histoire d'un objet collector.
 END:VEVENT
 
 BEGIN:VEVENT
@@ -25,7 +33,7 @@ SUMMARY:🧰 Organisation collection Pokémon
 DTSTART:20260907T190000
 DTEND:20260907T200000
 RRULE:FREQ=MONTHLY
-DESCRIPTION:Classer les cartes, vérifier sleeves et protections, ranger les nouveaux objets et mettre à jour l'inventaire.
+DESCRIPTION:Classer cartes, vérifier protections, ranger objets, mettre à jour inventaire et photos.
 END:VEVENT
 
 BEGIN:VEVENT
@@ -33,15 +41,23 @@ SUMMARY:🔎 Veille sorties Pokémon et marché collector
 DTSTART:20260915T190000
 DTEND:20260915T193000
 RRULE:FREQ=MONTHLY
-DESCRIPTION:Regarder les nouvelles extensions TCG, sorties Pokémon Center, figurines, peluches et opportunités intéressantes.
+DESCRIPTION:Regarder nouvelles extensions TCG, Pokémon Center, figurines, peluches et opportunités intéressantes.
 END:VEVENT
 
 BEGIN:VEVENT
-SUMMARY:📸 Photo souvenir Pokémon Box
+SUMMARY:🎮 Session Pokémon plaisir
+DTSTART:20260918T200000
+DTEND:20260918T213000
+RRULE:FREQ=MONTHLY
+DESCRIPTION:Moment sans objectif financier : jeu Pokémon, dessin, manga, série animée ou exploration de l'univers Pokémon.
+END:VEVENT
+
+BEGIN:VEVENT
+SUMMARY:📸 Photo archive Pokémon Box
 DTSTART:20260920T150000
 DTEND:20260920T153000
 RRULE:FREQ=MONTHLY
-DESCRIPTION:Prendre une photo de la box du mois et documenter la progression de la collection.
+DESCRIPTION:Photographier les acquisitions du mois et conserver l'évolution de la collection.
 END:VEVENT
 
 BEGIN:VEVENT
@@ -49,7 +65,7 @@ SUMMARY:💰 Budget Pokémon et bilan du mois
 DTSTART:20260928T190000
 DTEND:20260928T193000
 RRULE:FREQ=MONTHLY
-DESCRIPTION:Faire le bilan : dépenses, achats réussis, envies reportées et budget du mois suivant.
+DESCRIPTION:Bilan dépenses, achats réussis, envies reportées, budget restant et préparation du mois suivant.
 END:VEVENT
 
 BEGIN:VEVENT
@@ -57,15 +73,23 @@ SUMMARY:🏆 Achat patrimoine Pokémon
 DTSTART:20260901T120000
 DTEND:20260901T130000
 RRULE:FREQ=MONTHLY;INTERVAL=3
-DESCRIPTION:Achat d'une pièce importante tous les 3 mois : ETB anniversaire, coffret premium, carte recherchée ou objet collector durable.
+DESCRIPTION:Achat d'une pièce importante : ETB anniversaire, coffret premium, carte recherchée ou objet collector durable. Garder une vision long terme.
 END:VEVENT
 
 BEGIN:VEVENT
-SUMMARY:🎁 Grande ouverture collector anniversaire
+SUMMARY:🗓️ Revue collection trimestrielle
+DTSTART:20260930T190000
+DTEND:20260930T200000
+RRULE:FREQ=MONTHLY;INTERVAL=3
+DESCRIPTION:Analyser la collection : valeur estimée, pièces préférées, objectifs futurs et stratégie de conservation.
+END:VEVENT
+
+BEGIN:VEVENT
+SUMMARY:🎁 Grande ouverture collector annuelle
 DTSTART:20261201T120000
 DTEND:20261201T130000
 RRULE:FREQ=YEARLY
-DESCRIPTION:Créer une grosse box annuelle avec une pièce plaisir et un souvenir Pokémon important.
+DESCRIPTION:Créer une grosse box annuelle avec une pièce plaisir importante et un souvenir Pokémon de l'année.
 END:VEVENT
 
 END:VCALENDAR
